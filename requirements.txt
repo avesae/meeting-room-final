@@ -1,0 +1,11 @@
+fastapi==0.115.13
+uvicorn==0.34.3
+SQLAlchemy==2.0.41
+asyncpg==0.30.0
+alembic==1.16.2
+pydantic-settings==2.10.1
+httpx==0.28.1
+PyJWT==2.10.1
+PyYAML==6.0.2
+pytest==8.4.1
+pytest-asyncio==1.0.0
